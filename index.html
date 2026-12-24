@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B1220">
+<title>TUESLEARNER</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+<header><div><h1 id="title">TUESLEARNER</h1><small id="today"></small></div><button class="ghost" data-a="settings">Settings</button></header>
+<main id="view"></main>
+</div>
+<nav aria-label="Main"><button data-a="nav" data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>Home</button><button data-a="nav" data-v="timer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Timer</button><button data-a="nav" data-v="journal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h13a1 1 0 011 1v17H7a2 2 0 01-2-2zM9 8h6M9 12h6"/></svg>Journal</button><button data-a="nav" data-v="revisions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 10-2 6M20 4v7h-7"/></svg>Revisions</button><button data-a="nav" data-v="stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Statistics</button></nav>
+<div id="sheet" hidden></div>
+<div id="toast" role="status" hidden></div>
+<script src="schedule.js"></script>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
